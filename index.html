@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elegant Her - Women's Fashion</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ElegantHer</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Discover Your Style</h1>
+        <p>Trendy • Elegant • Confident</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Featured Collection</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://source.unsplash.com/300x400/?dress" alt="Dress">
+                <h3>Floral Dress</h3>
+                <p>$59.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://source.unsplash.com/300x400/?women-fashion" alt="Fashion">
+                <h3>Summer Top</h3>
+                <p>$29.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://source.unsplash.com/300x400/?heels" alt="Heels">
+                <h3>Elegant Heels</h3>
+                <p>$79.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>ElegantHer brings you modern women's fashion designed to empower confidence and style.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 ElegantHer. All rights reserved.</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
